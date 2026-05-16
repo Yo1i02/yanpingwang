@@ -1,0 +1,116 @@
+/* 基礎設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #e0e0e0;
+    font-family: "Microsoft JhengHei", sans-serif;
+    /* 允許垂直滾動，但隱藏預設難看的滾動條 */
+    overflow-y: scroll; 
+}
+body::-webkit-scrollbar { display: none; } /* 隱藏 Chrome/Safari 滾動條 */
+
+.game-section {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px dashed #333;
+    transition: opacity 0.5s ease;
+}
+
+.main-content {
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* 驚悚黑暗風文字 */
+.dark-plot {
+    color: #ff4d4d;
+    text-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+}
+
+/* 獎勵提示 */
+.reward {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+/* 按鈕樣式 */
+button {
+    background: #222;
+    color: #fff;
+    border: 1px solid #555;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin: 10px;
+}
+button:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* 隱藏未解鎖的關卡 */
+.hidden {
+    display: none !important;
+}
+
+/* ----------------------------------
+   右側浮動圓形按鍵樣式 
+---------------------------------- */
+.floating-nav {
+    position: fixed;
+    right: 30px;
+    bottom: 50px; /* 或者靠中間：top: 50%; transform: translateY(-50%); */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999; /* 確保按鈕在最上層 */
+}
+
+.floating-nav button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; /* 變成正圓形 */
+    background-color: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.6);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    padding: 0;
+    margin: 0;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    backdrop-filter: blur(5px); /* 磨砂玻璃效果，很有質感 */
+    transition: all 0.3s ease;
+}
+
+/* 滑鼠移上去變亮並稍微放大 */
+.floating-nav button:hover {
+    background-color: #ffffff;
+    color: #000000;
+    border-color: #ffffff;
+    transform: scale(1.1);
+}

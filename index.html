@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>延平王抉擇錄：怪盜懶雲番外篇</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="floating-nav">
+        <button id="btn-top" title="回到頂部">▲</button>
+        <button id="btn-bottom" title="前往末尾">▼</button>
+    </div>
+
+    <section id="stage-1" class="game-section">
+        <div class="main-content">
+            <h2>第一關：命運的抉擇</h2>
+            <p>清廷差使已至，鄭成功，你是否選擇歸順清廷？</p>
+            <div class="choice-container">
+                <button class="choice-btn" onclick="choosePath('yes')">歸順清廷</button>
+                <button class="choice-btn" onclick="choosePath('no')">誓死抵抗</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="stage-2-1" class="game-section hidden branch">
+        <div class="main-content">
+            <h2>第二關：血色歸途</h2>
+            <p class="dark-plot">眼前是一片腥紅。父母雙雙慘死於你面前……</p>
+            <p class="dark-plot">強烈的執念與扭曲的愛意驅使著你，你顫抖地解剖了母親的屍身……</p>
+            <p>在冰冷的血肉之中，你摸索到了一封被鮮血浸透的【母親遺書】。</p>
+            <button class="next-stage-btn" onclick="nextStage(3)">收下遺書，繼續前進</button>
+        </div>
+    </section>
+
+    <section id="stage-2-2" class="game-section hidden branch">
+        <div class="main-content">
+            <h2>第二關：起義祭旗</h2>
+            <p>你毅然拒絕！斬斷清廷說客的旗幟。此時，忠僕為你呈上了兩封密信……</p>
+            <p>你獲得了【父親的家書】與【母親的遺書】。</p>
+            <button class="next-stage-btn" onclick="nextStage(3)">收下書信，整合軍隊</button>
+        </div>
+    </section>
+
+    <section id="stage-3" class="game-section hidden">
+        <div class="main-content">
+            <h2>第三關：尋找忠臣</h2>
+            <p>「詩詞之中暗藏玄機，唯有找出真正的忠臣，方能登上有正確吃水深的戰船……」</p>
+            <p class="reward">💡 成功找出忠臣（陳澤）！獲得：【正確的戰船】與【地圖碎片Ａ】</p>
+            <button class="next-stage-btn" onclick="nextStage(4)">揚帆出發</button>
+        </div>
+    </section>
+
+    <section id="stage-4" class="game-section hidden">
+        <div class="main-content">
+            <h2>第四關：鯤身漲潮</h2>
+            <p>海水正緩緩上升……當水位到達臨界點時，凝視著月光下的倒影……</p>
+            <p class="reward">💡 倒影顯現！看穿了【荷蘭人的水源位置】。獲得：【地圖碎片Ｂ】</p>
+            <button class="next-stage-btn" onclick="nextStage(5)">切斷水源</button>
+        </div>
+    </section>
+
+    <section id="stage-5" class="game-section hidden">
+        <div class="main-content">
+            <h2>第五關：水管與彈珠</h2>
+            <p>（實體機關：利用水管與彈珠模擬水源截流）</p>
+            <p class="reward">💡 成功切斷荷蘭人水源！獲得：【地圖碎片Ｃ】</p>
+            <button class="next-stage-btn" onclick="nextStage(6)">迎擊敵軍</button>
+        </div>
+    </section>
+
+    <section id="stage-6" class="game-section hidden">
+        <div class="main-content">
+            <h2>第六關：夜幕閃燈</h2>
+            <p>遠處的燈火開始規律地閃爍。注意閃爍的次數，那代表著前進的順序密碼……</p>
+            <p class="reward">💡 破解密碼！解開下一關通道。獲得：【地圖碎片Ｄ】</p>
+            <button class="next-stage-btn" onclick="nextStage(7)">前往最後的根據地</button>
+        </div>
+    </section>
+
+    <section id="stage-7" class="game-section hidden">
+        <div class="main-content">
+            <h2>第七關：屯田復國</h2>
+            <p>拼湊前四關獲得的地圖碎片（Ａ、Ｂ、Ｃ、Ｄ），眼前出現了適合開墾的軍營腹地。</p>
+            <p>【前後左右營】各有不同的生長週期與培養方式，請妥善配置……</p>
+            <h3 class="ending-text">－ 終章：台灣開拓之始 －</h3>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
